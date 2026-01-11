@@ -1,0 +1,28 @@
+<div class="mb-3">
+    <label class="form-label">Имя</label>
+    <input type="text" name="first_name" class="form-control" value="{{ contact.first_name if contact else '' }}" required>
+</div>
+<div class="mb-3">
+    <label class="form-label">Фамилия</label>
+    <input type="text" name="last_name" class="form-control" value="{{ contact.last_name if contact else '' }}" required>
+</div>
+<div class="mb-3">
+    <label class="form-label">Отчество</label>
+    <input type="text" name="middle_name" class="form-control" value="{{ contact.middle_name if contact else '' }}">
+</div>
+<div class="mb-3">
+    <label class="form-label">Телефон</label>
+    <input type="text" name="phone" class="form-control" value="{{ contact.phone if contact else '' }}">
+</div>
+<div class="mb-3">
+    <label class="form-label">Компания</label>
+    <input type="text" name="company" class="form-control" value="{{ contact.company if contact else '' }}">
+</div>
+<div class="mb-3">
+    <label class="form-label">Должность</label>
+    <input type="text" name="occupation" class="form-control" value="{{ contact.occupation if contact else '' }}">
+</div>
+<div class="mb-3">
+    <label class="form-label">Примечание</label>
+    <textarea name="notes" class="form-control">{{ contact.notes if contact else '' }}</textarea>
+</div>
